@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:14:10.098Z",
+  "updatedAt": "2026-11-30T16:44:09.044Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -9,13 +9,13 @@
       "subscribers": 59700,
       "totalViews": 191367261,
       "increase48h": 57790,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": {
         "id": "k5T0WKIb7gg",
         "title": "Ranking The \"INTENSE\" Cam2r Moments 😂",
         "publishedAt": "2026-11-25T13:27:03Z",
         "thumbnail": "https://i.ytimg.com/vi/k5T0WKIb7gg/mqdefault.jpg",
-        "views": 32002
+        "views": 32000
       }
     },
     {
@@ -26,7 +26,7 @@
       "subscribers": 431,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -37,7 +37,7 @@
       "subscribers": 4300,
       "totalViews": 2597820,
       "increase48h": 28,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": {
         "id": "I9tUJgbgLV8",
         "title": "Ranking SURPRISED Cam2r Reactions 😱",
@@ -54,7 +54,7 @@
       "subscribers": 562,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -65,7 +65,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -76,7 +76,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -87,7 +87,7 @@
       "subscribers": 5,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -98,7 +98,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -109,7 +109,7 @@
       "subscribers": 40,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -120,7 +120,7 @@
       "subscribers": 73,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -131,7 +131,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -142,7 +142,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -153,7 +153,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": null
     },
     {
@@ -164,13 +164,13 @@
       "subscribers": 2720,
       "totalViews": 9064788,
       "increase48h": 6629,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": {
         "id": "-sVkrP6DfaU",
         "title": "Ranking WACKED Danger Nunley Reactions 🔥",
         "publishedAt": "2026-11-25T13:09:28Z",
         "thumbnail": "https://i.ytimg.com/vi/-sVkrP6DfaU/mqdefault.jpg",
-        "views": 6740
+        "views": 6731
       }
     },
     {
@@ -180,8 +180,8 @@
       "url": "https://www.youtube.com/@dripitipi",
       "subscribers": 1400,
       "totalViews": 4911201,
-      "increase48h": 1004,
-      "baselineAt": "2026-11-28T16:13:46.270Z",
+      "increase48h": 1651,
+      "baselineAt": "2026-11-28T16:43:54.672Z",
       "latest": {
         "id": "4t7otz-tVOk",
         "title": "Ranking WILDEST Danger Nunley Reactions 😂",
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-11-30T16:14:38.404996+00:00",
+  "scheduleUpdatedAt": "2026-11-30T16:44:36.624333+00:00",
   "scheduleError": false
 }

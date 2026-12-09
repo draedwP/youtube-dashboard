@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:13:30.079Z",
+  "updatedAt": "2026-12-09T18:43:27.312Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -8,14 +8,14 @@
       "url": "https://www.youtube.com/@theovonaction",
       "subscribers": 59700,
       "totalViews": 191772636,
-      "increase48h": 84501,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "increase48h": 48148,
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": {
         "id": "J_wAoXGp8zs",
         "title": "Ranking The \"BONKERS\" Cam2r Moments 😂",
         "publishedAt": "2026-12-09T15:15:19Z",
         "thumbnail": "https://i.ytimg.com/vi/J_wAoXGp8zs/mqdefault.jpg",
-        "views": 293
+        "views": 331
       }
     },
     {
@@ -26,7 +26,7 @@
       "subscribers": 431,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -35,9 +35,9 @@
       "title": "FoxBarra",
       "url": "https://www.youtube.com/@foxbarra",
       "subscribers": 4290,
-      "totalViews": 2597901,
-      "increase48h": 7,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "totalViews": 2597909,
+      "increase48h": 15,
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": {
         "id": "I9tUJgbgLV8",
         "title": "Ranking SURPRISED Cam2r Reactions 😱",
@@ -54,7 +54,7 @@
       "subscribers": 561,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -65,7 +65,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -76,7 +76,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -87,7 +87,7 @@
       "subscribers": 5,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -98,7 +98,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -109,7 +109,7 @@
       "subscribers": 40,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -120,7 +120,7 @@
       "subscribers": 73,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -131,7 +131,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -142,7 +142,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -153,7 +153,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": null
     },
     {
@@ -162,9 +162,9 @@
       "title": "Friend Bara",
       "url": "https://www.youtube.com/@friendbara",
       "subscribers": 2990,
-      "totalViews": 10225911,
-      "increase48h": 47706,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "totalViews": 10227447,
+      "increase48h": 49242,
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": {
         "id": "KQFD1dkka5Y",
         "title": "Ranking WILDEST Danger Nunley Reactions 🔥",
@@ -181,7 +181,7 @@
       "subscribers": 1400,
       "totalViews": 4927746,
       "increase48h": 785,
-      "baselineAt": "2026-12-07T18:14:01.688Z",
+      "baselineAt": "2026-12-07T18:44:01.941Z",
       "latest": {
         "id": "RaAU68OKYec",
         "title": "Ranking BANANAS Danger Nunley Reactions 😂",
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-12-09T18:13:56.376946+00:00",
+  "scheduleUpdatedAt": "2026-12-09T18:43:53.449116+00:00",
   "scheduleError": false
 }

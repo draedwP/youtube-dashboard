@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:43:49.150Z",
+  "updatedAt": "2026-12-12T04:13:59.871Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -9,7 +9,7 @@
       "subscribers": 59700,
       "totalViews": 191945180,
       "increase48h": 172544,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": {
         "id": "6qb0J7NTx3U",
         "title": "Ranking The \"YIKES\" Cam2r Moments 😂",
@@ -26,7 +26,7 @@
       "subscribers": 431,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -37,7 +37,7 @@
       "subscribers": 4290,
       "totalViews": 2597921,
       "increase48h": 12,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": {
         "id": "I9tUJgbgLV8",
         "title": "Ranking SURPRISED Cam2r Reactions 😱",
@@ -54,7 +54,7 @@
       "subscribers": 560,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -65,7 +65,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -76,7 +76,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -87,7 +87,7 @@
       "subscribers": 5,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -98,7 +98,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -109,7 +109,7 @@
       "subscribers": 40,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -120,7 +120,7 @@
       "subscribers": 73,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -131,7 +131,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -142,7 +142,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -153,7 +153,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": null
     },
     {
@@ -164,13 +164,13 @@
       "subscribers": 3030,
       "totalViews": 10288498,
       "increase48h": 61051,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": {
         "id": "XJdpD7pKRxM",
         "title": "Ranking DARING Danger Nunley Reactions 🔥",
         "publishedAt": "2026-12-11T13:48:13Z",
         "thumbnail": "https://i.ytimg.com/vi/XJdpD7pKRxM/mqdefault.jpg",
-        "views": 19495
+        "views": 21969
       }
     },
     {
@@ -181,7 +181,7 @@
       "subscribers": 1400,
       "totalViews": 4929784,
       "increase48h": 1816,
-      "baselineAt": "2026-12-10T03:43:23.870Z",
+      "baselineAt": "2026-12-10T04:13:21.074Z",
       "latest": {
         "id": "RaAU68OKYec",
         "title": "Ranking BANANAS Danger Nunley Reactions 😂",
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-12-12T03:44:13.870918+00:00",
+  "scheduleUpdatedAt": "2026-12-12T04:14:25.246125+00:00",
   "scheduleError": false
 }

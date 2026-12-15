@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:13:50.732Z",
+  "updatedAt": "2026-12-15T00:43:50.580Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -9,7 +9,7 @@
       "subscribers": 59700,
       "totalViews": 192027095,
       "increase48h": 49968,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": {
         "id": "35SGS_BX_FQ",
         "title": "Ranking The \"CRAZYNESS\" Cam2r Moments 😂",
@@ -26,7 +26,7 @@
       "subscribers": 429,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -37,7 +37,7 @@
       "subscribers": 4280,
       "totalViews": 2597955,
       "increase48h": 24,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": {
         "id": "I9tUJgbgLV8",
         "title": "Ranking SURPRISED Cam2r Reactions 😱",
@@ -54,7 +54,7 @@
       "subscribers": 560,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -65,7 +65,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -76,7 +76,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -87,7 +87,7 @@
       "subscribers": 5,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -98,7 +98,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -109,7 +109,7 @@
       "subscribers": 40,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -120,7 +120,7 @@
       "subscribers": 73,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -131,7 +131,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -142,7 +142,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -153,7 +153,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": null
     },
     {
@@ -164,13 +164,13 @@
       "subscribers": 3050,
       "totalViews": 10442719,
       "increase48h": 83112,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": {
         "id": "HgtV75SXu3c",
         "title": "Ranking HYPED Danger Nunley Reactions 🔥",
         "publishedAt": "2026-12-14T13:25:12Z",
         "thumbnail": "https://i.ytimg.com/vi/HgtV75SXu3c/mqdefault.jpg",
-        "views": 374
+        "views": 406
       }
     },
     {
@@ -181,7 +181,7 @@
       "subscribers": 1400,
       "totalViews": 4931211,
       "increase48h": 728,
-      "baselineAt": "2026-12-13T00:13:50.861Z",
+      "baselineAt": "2026-12-13T00:43:49.830Z",
       "latest": {
         "id": "RaAU68OKYec",
         "title": "Ranking BANANAS Danger Nunley Reactions 😂",
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-12-15T00:14:13.771692+00:00",
+  "scheduleUpdatedAt": "2026-12-15T00:44:17.187396+00:00",
   "scheduleError": false
 }

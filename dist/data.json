@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:14:10.222Z",
+  "updatedAt": "2026-12-22T20:43:57.196Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -15,7 +15,7 @@
         "title": "Ranking The \"SHOCKING\" Cam2r Moments 😂",
         "publishedAt": "2026-12-22T13:48:32Z",
         "thumbnail": "https://i.ytimg.com/vi/WdgR2nrJfWo/mqdefault.jpg",
-        "views": 14199
+        "views": 21938
       }
     },
     {
@@ -35,8 +35,8 @@
       "title": "FoxBarra",
       "url": "https://www.youtube.com/@foxbarra",
       "subscribers": 4270,
-      "totalViews": 2598052,
-      "increase48h": 10,
+      "totalViews": 2598050,
+      "increase48h": 8,
       "baselineAt": "2026-12-20T20:13:52.367Z",
       "latest": {
         "id": "I9tUJgbgLV8",
@@ -170,7 +170,7 @@
         "title": "Ranking SPECTACULAR Danger Nunley Reactions 🔥",
         "publishedAt": "2026-12-22T13:19:24Z",
         "thumbnail": "https://i.ytimg.com/vi/jkjSotqPt2Q/mqdefault.jpg",
-        "views": 3426
+        "views": 4050
       }
     },
     {
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-12-22T20:14:36.359025+00:00",
+  "scheduleUpdatedAt": "2026-12-22T20:44:33.342885+00:00",
   "scheduleError": false
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:43:51.759Z",
+  "updatedAt": "2026-12-22T15:13:54.502Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -7,15 +7,15 @@
       "title": "Theo Love Action",
       "url": "https://www.youtube.com/@theovonaction",
       "subscribers": 60100,
-      "totalViews": 193438493,
-      "increase48h": 410125,
+      "totalViews": 193472953,
+      "increase48h": 444585,
       "baselineAt": "2026-12-20T14:52:34.721Z",
       "latest": {
         "id": "WdgR2nrJfWo",
         "title": "Ranking The \"SHOCKING\" Cam2r Moments 😂",
         "publishedAt": "2026-12-22T13:48:32Z",
         "thumbnail": "https://i.ytimg.com/vi/WdgR2nrJfWo/mqdefault.jpg",
-        "views": 70
+        "views": 119
       }
     },
     {
@@ -162,15 +162,15 @@
       "title": "Friend Bara",
       "url": "https://www.youtube.com/@friendbara",
       "subscribers": 3100,
-      "totalViews": 10772108,
-      "increase48h": 103730,
+      "totalViews": 10802099,
+      "increase48h": 133721,
       "baselineAt": "2026-12-20T14:52:34.721Z",
       "latest": {
         "id": "jkjSotqPt2Q",
         "title": "Ranking SPECTACULAR Danger Nunley Reactions 🔥",
         "publishedAt": "2026-12-22T13:19:24Z",
         "thumbnail": "https://i.ytimg.com/vi/jkjSotqPt2Q/mqdefault.jpg",
-        "views": 138
+        "views": 188
       }
     },
     {
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2026-12-22T14:44:18.060145+00:00",
+  "scheduleUpdatedAt": "2026-12-22T15:14:22.666797+00:00",
   "scheduleError": false
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:13:57.724Z",
+  "updatedAt": "2027-01-01T14:44:24.237Z",
   "channels": [
     {
       "handle": "theovonaction",
@@ -9,13 +9,13 @@
       "subscribers": 60200,
       "totalViews": 194277012,
       "increase48h": 84961,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": {
         "id": "TWMxDAW5a0o",
         "title": "Ranking The \"HELLISH\" Cam2r Moments 😂",
         "publishedAt": "2027-01-01T13:07:15Z",
         "thumbnail": "https://i.ytimg.com/vi/TWMxDAW5a0o/mqdefault.jpg",
-        "views": 88
+        "views": 124
       }
     },
     {
@@ -26,7 +26,7 @@
       "subscribers": 427,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -37,7 +37,7 @@
       "subscribers": 4270,
       "totalViews": 2598110,
       "increase48h": 15,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": {
         "id": "I9tUJgbgLV8",
         "title": "Ranking SURPRISED Cam2r Reactions 😱",
@@ -54,7 +54,7 @@
       "subscribers": 557,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -65,7 +65,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -76,7 +76,7 @@
       "subscribers": 6,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -87,7 +87,7 @@
       "subscribers": 5,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -98,7 +98,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -109,7 +109,7 @@
       "subscribers": 39,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -120,7 +120,7 @@
       "subscribers": 73,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -131,7 +131,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -142,7 +142,7 @@
       "subscribers": 0,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -153,7 +153,7 @@
       "subscribers": 2,
       "totalViews": 0,
       "increase48h": 0,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": null
     },
     {
@@ -163,8 +163,8 @@
       "url": "https://www.youtube.com/@friendbara",
       "subscribers": 3160,
       "totalViews": 11128371,
-      "increase48h": 157619,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "increase48h": 126966,
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": {
         "id": "p6wvPQSRwNU",
         "title": "Ranking RANKING Danger Nunley Reactions 🔥",
@@ -181,7 +181,7 @@
       "subscribers": 1400,
       "totalViews": 4939303,
       "increase48h": 589,
-      "baselineAt": "2026-12-30T14:14:02.291Z",
+      "baselineAt": "2026-12-30T14:44:03.538Z",
       "latest": {
         "id": "RaAU68OKYec",
         "title": "Ranking BANANAS Danger Nunley Reactions 😂",
@@ -269,6 +269,6 @@
       "success": true
     }
   ],
-  "scheduleUpdatedAt": "2027-01-01T14:14:23.032385+00:00",
+  "scheduleUpdatedAt": "2027-01-01T14:44:50.212518+00:00",
   "scheduleError": false
 }
